@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Sahil Bhardwaj",
+  name: "sSahil Bhardwaj",
   role: "Full Stack Developer",
   tagline: "IT Professional since September 2020",
   summary:
